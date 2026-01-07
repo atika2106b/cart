@@ -1,0 +1,52 @@
+# Laravel / PHP
+/vendor
+/node_modules
+/.pnp
+/.pnp.js
+
+# Composer
+composer.phar
+
+# Environment
+.env
+.env.*.php
+
+# Logs & cache
+/storage/*.key
+/storage/debugbar
+/storage/*.log
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/bootstrap/cache/*.php
+
+# IDEs and OS
+/.idea
+/.vscode
+/.phpstorm.meta.php
+.DS_Store
+Thumbs.db
+
+# npm / build artifacts
+/public/build
+/public/hot
+/public/mix-manifest.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.cache
+dist
+build
+
+# Tests, coverage
+/coverage
+/.phpunit.result.cache
+
+# Laravel Mix / Vite
+/node_modules
+/mix-manifest.json
+
+# Optional: database sqlite file
+/database/*.sqlite
